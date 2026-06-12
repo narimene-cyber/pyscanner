@@ -12,7 +12,7 @@ def ceasar(message, key, mode):
 
 
 message = input("enter your message: ")
-key = int(input("enter your key: "))
+key = int(input("enter the key: "))
 mode = input("Encrypt or decrypt? (e/d): ").strip().lower()
 
 if mode in ("e", "encrypt", "encryption"):
